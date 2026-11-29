@@ -22,8 +22,8 @@ I work across **product strategy, discovery, roadmap, analytics, experimentation
 
 - **[27%]** improvement in [activation/conversion/retention]
 - **[$25000]** revenue or business impact from [product/initiative]
-- Led [product/feature/platform] from **discovery → launch → optimization**
-- Delivered [product/initiative] across **[X] markets / X customers / X users]**
+- Led KYC from **discovery → launch → optimization**
+- Delivered user across **3 markets / 10000 customers**
 - Improved [metric] by **[X%]** through [specific product initiative]
 
 ### Product Philosophy
