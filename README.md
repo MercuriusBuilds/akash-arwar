@@ -20,11 +20,11 @@ I work across **product strategy, discovery, roadmap, analytics, experimentation
 
 ### Selected Impact
 
-- **[27%]** improvement in Retention
-- **[$25000]** revenue or business impact from iGaming Solution
-- Led KYC from **discovery → launch → optimization**
-- Delivered product roadmapping across **3 markets / 10000 customers**
-- Improved LTV by **[39%]** through Engagements
+- 32% DAU growth + 18% churn reduction — real-time collaboration launches at Gameium (within 90 days) 
+- 20% LTV increase — Behavioural analytics-driven monetization strategy at Gameium 
+- 30–35% faster feature delivery — Agile process redesign and documentation standards at Qafie Software 
+- 3+ new international markets unlocked — Compliance-ready KYC/AML framework at Qafie Software 
+- 15% booking conversion improvement — Funnel redesign for booking appointments at Vagaro
 
 ### Product Philosophy
 
