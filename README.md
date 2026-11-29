@@ -35,7 +35,7 @@ I believe strong products come from connecting:
 ### Featured Work
 
 #### Product Strategy
-https://github.com/MercuriusBuilds/product-strategy-case-studies(./product-strategy-case-studies)
+https://github.com/MercuriusBuilds/product-strategy-case-studies
 
 Case studies covering product discovery, prioritization, strategy, experimentation, and measurable outcomes.
 
