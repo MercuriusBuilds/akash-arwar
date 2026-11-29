@@ -1,6 +1,6 @@
-# [Your Name]
+# Akash Arwar
 
-### Senior Product Manager | Digital Products & SaaS | Product Strategy | Growth | AI
+###  Product Manager | Digital Products & SaaS | Product Strategy | Growth | AI
 
 Senior Product Manager with **5+ years of experience building and scaling digital products and SaaS solutions**, with a focus on solving customer problems, driving business outcomes, and leading products from discovery through execution.
 
@@ -20,8 +20,8 @@ I work across **product strategy, discovery, roadmap, analytics, experimentation
 
 ### Selected Impact
 
-- **[X%]** improvement in [activation/conversion/retention]
-- **[₹/$X]** revenue or business impact from [product/initiative]
+- **[27%]** improvement in [activation/conversion/retention]
+- **[$25000]** revenue or business impact from [product/initiative]
 - Led [product/feature/platform] from **discovery → launch → optimization**
 - Delivered [product/initiative] across **[X] markets / X customers / X users]**
 - Improved [metric] by **[X%]** through [specific product initiative]
