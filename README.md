@@ -24,7 +24,7 @@ I work across **product strategy, discovery, roadmap, analytics, experimentation
 - **[$25000]** revenue or business impact from [product/initiative]
 - Led KYC from **discovery → launch → optimization**
 - Delivered user across **3 markets / 10000 customers**
-- Improved [metric] by **[X%]** through [specific product initiative]
+- Improved LTV by **[39%]** through Engagements
 
 ### Product Philosophy
 
