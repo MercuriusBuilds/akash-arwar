@@ -43,3 +43,7 @@ I work at the intersection of customer needs, business strategy, data, and techn
 - Product Analytics & Experimentation
 - AI-native Product Experiences
 
+- Connect
+
+LinkedIn - linkedin.com/in/akash-arwar/
+
