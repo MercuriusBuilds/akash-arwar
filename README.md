@@ -2,7 +2,7 @@
 
 ###  Product Manager | Digital Products & SaaS | Product Strategy | Growth | AI
 
-Senior Product Manager with **5+ years of experience building and scaling digital products and SaaS solutions**, with a focus on solving customer problems, driving business outcomes, and leading products from discovery through execution.
+Product Manager with **5+ years of experience building and scaling digital products and SaaS solutions**, with a focus on solving customer problems, driving business outcomes, and leading products from discovery through execution.
 
 I work across **product strategy, discovery, roadmap, analytics, experimentation, and cross-functional delivery**, partnering closely with engineering, design, data, sales, and business teams.
 
