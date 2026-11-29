@@ -68,7 +68,7 @@ Product hypotheses, experiment design, metrics, analysis, and decision framework
 
 ### Tools
 
-Jira · Confluence · Notion · Figma · Miro · SQL · Python · GitHub · AI/LLM Tools
+Jira · Confluence · Notion · Figma · Miro · SQL  · GitHub · AI/LLM Tools
 
 ### Currently Exploring
 
@@ -80,4 +80,4 @@ Jira · Confluence · Notion · Figma · Miro · SQL · Python · GitHub · AI/L
 
 ### Let's Connect
 
-[LinkedIn](YOUR_LINKEDIN_URL) · [Portfolio](YOUR_PORTFOLIO_URL)
+[LinkedIn](https://www.linkedin.com/in/akash-arwar/)
