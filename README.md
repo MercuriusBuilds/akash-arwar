@@ -20,10 +20,10 @@ I work across **product strategy, discovery, roadmap, analytics, experimentation
 
 ### Selected Impact
 
-- **[27%]** improvement in [activation/conversion/retention]
-- **[$25000]** revenue or business impact from [product/initiative]
+- **[27%]** improvement in Retention
+- **[$25000]** revenue or business impact from iGaming Solution
 - Led KYC from **discovery → launch → optimization**
-- Delivered user across **3 markets / 10000 customers**
+- Delivered product roadmapping across **3 markets / 10000 customers**
 - Improved LTV by **[39%]** through Engagements
 
 ### Product Philosophy
