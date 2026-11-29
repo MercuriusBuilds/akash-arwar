@@ -40,17 +40,17 @@ https://github.com/MercuriusBuilds/product-strategy-case-studies
 Case studies covering product discovery, prioritization, strategy, experimentation, and measurable outcomes.
 
 #### SaaS & Product Analytics
-[SaaS Metrics Dashboard](./saas-metrics-dashboard)
+https://github.com/MercuriusBuilds/saas-metrics-dashboard
 
 Exploring activation, retention, churn, monetization, cohorts, and SaaS business metrics.
 
 #### AI Product Management
-[AI Product Manager Toolkit](./ai-product-manager-toolkit)
+https://github.com/MercuriusBuilds/ai-product-manager-toolkit
 
 Frameworks for identifying, evaluating, designing, and measuring AI-powered product opportunities.
 
 #### Experimentation
-[Product Experimentation](./product-experimentation)
+https://github.com/MercuriusBuilds/product-experimentation
 
 Product hypotheses, experiment design, metrics, analysis, and decision frameworks.
 
